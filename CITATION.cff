@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite both the software (via its Zenodo DOI) and the associated article."
-title: "global_erosion_gep: Global soil-erosion Gross Ecosystem Product account"
-version: v1.0.1-LUP
-date-released: 2026-10-27
+title: "global_erosion_gep: a global Gross Ecosystem Product account for nature's soil-retention services protecting crop production"
+version: v3.0.0-LUP
+date-released: 2026-12-04
 doi: 10.5281/zenodo.23681736
 url: "https://github.com/Nfamarak/global_erosion_gep"
 repository-code: "https://github.com/Nfamarak/global_erosion_gep"
@@ -19,18 +19,19 @@ authors:
     orcid: "https://orcid.org/0000-0001-9903-1787"
   - family-names: Colesanti Senni
     given-names: Chiara
-    affiliation: "University of Zurich"
+    affiliation: "Department of Finance, University of Zurich, Zurich, Switzerland"
     orcid: "https://orcid.org/0000-0001-8029-4106"
 keywords:
-  - soil erosion
-  - ecosystem services
+  - soil erosion by water
   - natural capital accounting
-  - gross ecosystem product
+  - environmental-economic accounting
+  - erosion-regulation service
+  - ecosystem service valuation
+  - agricultural productivity
   - InVEST SDR
-  - sediment retention
 preferred-citation:
   type: article
-  title: "How much crop production does nature protect from soil erosion? A global ecosystem-service account"
+  title: "A Global Gross Ecosystem Product account for nature's soil-retention services protecting crop production"
   authors:
     - family-names: Dampha
       given-names: Nfamara K.
