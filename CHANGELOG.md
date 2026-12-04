@@ -1,5 +1,19 @@
 # Changelog
 
+## v3.0.0-LUP — harmonized per-crop account (Land Use Policy revision, 2026-12)
+- Per-crop valuation (`GEP_EROSION_VALUATION_MODE=percrop`) is now the **default** and
+  the headline basis (previously `shock_x_gpv` was the default). Headline (2019 constant
+  USD): SES-11 59.913 B / 169 countries; EPS-5 106.012 B / 172 countries.
+- Added receiving-pixel-excluded robustness variant
+  (`conditioned_inputs/upstream_conditioned_excl.py`), addressing the upstream
+  double-counting / independence check: combined 53.889 B (-10.1%), reduction confined
+  to the upstream term (on-farm 47.883 unchanged; upstream 48.038 -> 23.847), per-country
+  reductions 0.4-20.3%, top-five set unchanged (Philippines/Japan swap 4th/5th).
+- % of crop GPV: 1.92% (SES-11) / 3.41% (EPS-5), against the harmonized crop-value base
+  (~3,113 B, sum of `crop_gpv_const2019` in `integrated_country_gep.csv`).
+- Author list completed to three (added Colesanti Senni; ORCID 0000-0001-8029-4106).
+  `CITATION.cff` and `.zenodo.json` refreshed to v3.0.0-LUP and the final article title.
+
 ## Revision — harmonized per-crop valuation (2026-11)
 - New valuation mode `GEP_EROSION_VALUATION_MODE=percrop` aligns the erosion
   account with the common GTAP-InVEST `crop_provision` per-crop values and removes
