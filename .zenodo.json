@@ -1,6 +1,6 @@
 {
   "upload_type": "software",
-  "title": "global_erosion_gep: a global Gross Ecosystem Product account for nature's soil-retention services protecting crop production",
+  "title": "global_erosion_gep: a global ecosystem-service account of crop production protected from soil erosion",
   "version": "v3.0.0-LUP",
   "access_right": "open",
   "license": "MIT",
@@ -21,7 +21,7 @@
       "orcid": "0000-0001-8029-4106"
     }
   ],
-  "description": "Code archive for the Land Use Policy revision of Dampha, Johnson & Colesanti Senni, \"A Global Gross Ecosystem Product account for nature's soil-retention services protecting crop production\" (LUP-D-26-02970). The soil-retention Gross Ecosystem Product account is computed on a hydrologically conditioned 1 km (HydroSHEDS v1) DEM with per-crop crop-provision valuation (production x price, constant 2019 USD, FAO-to-SPAM correspondence) and crop-specific erosion-yield elasticities. Headline (2019 constant USD): SES-11 59.9 billion/yr across 169 countries; EPS-5 106.0 billion/yr across 172 countries (probabilistic union of the on-farm and upstream pathways). Includes the Danube/Elbe HydroRIVERS routing validation (SI Fig. S10) and a receiving-pixel-excluded robustness variant (combined 53.9 billion/yr, a 10.1% reduction confined to the upstream term). Supersedes v2.0.0-LUP. Primary inputs (SPAM2020, FAOSTAT, World Bank GDP, ESA-CCI Land Cover 2019, HydroSHEDS, InVEST SDR) are public and cited in the manuscript's Data and Code Availability statement. Please cite both this software (via its Zenodo DOI) and the associated article.",
+  "description": "Code archive for the Land Use Policy revision of Dampha, Johnson & Colesanti Senni, \"How much crop production does nature protect from soil erosion? A global ecosystem-service account\" (LUP-D-26-02970). The soil-retention Gross Ecosystem Product account is computed on a hydrologically conditioned 1 km (HydroSHEDS v1) DEM with per-crop crop-provision valuation (production x price, constant 2019 USD, FAO-to-SPAM correspondence) and crop-specific erosion-yield elasticities. Headline (2019 constant USD): SES-11 59.9 billion/yr across 169 countries; EPS-5 106.0 billion/yr across 172 countries (probabilistic union of the on-farm and upstream pathways). Includes the Danube/Elbe HydroRIVERS routing validation (SI Fig. S10) and a receiving-pixel-excluded robustness variant (combined 53.9 billion/yr, a 10.1% reduction confined to the upstream term). Supersedes v2.0.0-LUP. Primary inputs (SPAM2020, FAOSTAT, World Bank GDP, ESA-CCI Land Cover 2019, HydroSHEDS, InVEST SDR) are public and cited in the manuscript's Data and Code Availability statement. Please cite both this software (via its Zenodo DOI) and the associated article.",
   "keywords": [
     "soil erosion by water",
     "natural capital accounting",
