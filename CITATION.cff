@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite both the software (via its Zenodo DOI) and the associated article."
-title: "global_erosion_gep: a global Gross Ecosystem Product account for nature's soil-retention services protecting crop production"
+title: "global_erosion_gep: a global ecosystem-service account of crop production protected from soil erosion"
 version: v3.0.0-LUP
 date-released: 2026-12-04
 doi: 10.5281/zenodo.23681736
@@ -31,7 +31,7 @@ keywords:
   - InVEST SDR
 preferred-citation:
   type: article
-  title: "A Global Gross Ecosystem Product account for nature's soil-retention services protecting crop production"
+  title: "How much crop production does nature protect from soil erosion? A global ecosystem-service account"
   authors:
     - family-names: Dampha
       given-names: Nfamara K.
